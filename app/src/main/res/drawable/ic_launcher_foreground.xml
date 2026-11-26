@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Back (original) app card -->
+    <path
+        android:fillColor="#80B3E5FC"
+        android:pathData="M34,26h28c3.31,0 6,2.69 6,6v28c0,3.31 -2.69,6 -6,6H34c-3.31,0 -6,-2.69 -6,-6V32c0,-3.31 2.69,-6 6,-6z" />
+
+    <!-- Subtle drop shadow behind front card -->
+    <path
+        android:fillColor="#33000000"
+        android:pathData="M44,41h28c3.31,0 6,2.69 6,6v28c0,3.31 -2.69,6 -6,6H44c-3.31,0 -6,-2.69 -6,-6V47c0,-3.31 2.69,-6 6,-6z" />
+
+    <!-- Front (cloned) app card -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42,39h28c3.31,0 6,2.69 6,6v28c0,3.31 -2.69,6 -6,6H42c-3.31,0 -6,-2.69 -6,-6V45c0,-3.31 2.69,-6 6,-6z" />
+
+    <!-- Parallel lines ("||") clone symbol inside front card -->
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M50,49h4c1.1,0 2,0.9 2,2v16c0,1.1 -0.9,2 -2,2h-4c-1.1,0 -2,-0.9 -2,-2V51c0,-1.1 0.9,-2 2,-2z" />
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M58,49h4c1.1,0 2,0.9 2,2v16c0,1.1 -0.9,2 -2,2h-4c-1.1,0 -2,-0.9 -2,-2V51c0,-1.1 0.9,-2 2,-2z" />
+</vector>

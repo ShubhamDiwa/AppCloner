@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    FileProvider paths used when sharing APK URIs with the system package installer.
+    'external-files-path' maps to Context.getExternalFilesDir(null) — no permission needed.
+-->
+<paths>
+    <external-files-path
+        name="apk_output"
+        path="." />
+</paths>
